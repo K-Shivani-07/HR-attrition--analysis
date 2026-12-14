@@ -104,7 +104,7 @@ The analysis reveals that attrition is primarily driven by **workload, early emp
 
 ##  Author
 
-**Gouri Sharma**
-Aspiring Data Analyst
+**Shivani**
+Data Analyst
 
 ---
